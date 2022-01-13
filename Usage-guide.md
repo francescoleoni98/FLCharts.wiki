@@ -62,3 +62,19 @@ public final class CustomHighlightedView: UIView, HighlightedView {
     }
 }
 ```
+
+## Configurations
+
+```swift
+let barConfig = FLBarConfig(colors: [.red, .blue, .green],
+                            radius: .capsule,
+                            spacing: 10)
+                            
+let axesLabelConfig = FLAxisLabelConfig(color: .black,
+                                        font: .preferredFont(forTextStyle: .body))
+
+let config = ChartConfig(bar: barConfig,
+                         axesLabels: axesLabelConfig)
+                         
+chart.config.dashedLines.color = .darkGray
+```
