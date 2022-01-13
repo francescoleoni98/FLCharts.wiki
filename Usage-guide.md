@@ -13,6 +13,15 @@ let chart = FLBarChart(data: data,
                        highlightView: CustomHighlightedView())
 ```
 
+## Card
+
+```swift
+let card = FLCard(chart: chart,
+                  style: .rounded)
+
+card.showAverage = false
+```
+
 ## Bar
 
 To create a custom bar create a `class` that inherits from `ChartBar`.
