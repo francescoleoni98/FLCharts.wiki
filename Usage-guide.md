@@ -5,12 +5,13 @@
 let monthsData = [BarData(name: "jan", values: [33]), [...]]
 
 let data = ChartData(title: "Consumptions",
-                     barData: monthsData,
+                     data: monthsData,
+                     legendKeys: [Key(key: "F1", color: .Gradient.purpleCyan),
+                                  Key(key: "F2", color: .green),
+                                  Key(key: "F3", color: .Gradient.sunset)],
                      unitOfMeasure: "scm")
 
-let chart = FLBarChart(data: data,
-                       bar: CustomChartBar.self,
-                       highlightView: CustomHighlightedView())
+let chart = FLChart(data: data, type: .bar(bar: FLMultipleValuesChartBar.self))
 ```
 
 ## Card
@@ -30,6 +31,7 @@ To create a custom bar create a `class` that inherits from `ChartBar`.
 public final class CustomChartBar: UIView, ChartBar {
     
     public var config: ChartConfig?
+    public var barConfig: FLBarConfig?
 
     public func configureViews() { 
         [...]
@@ -73,8 +75,7 @@ let barConfig = FLBarConfig(colors: [.red, .blue, .green],
 let axesLabelConfig = FLAxisLabelConfig(color: .black,
                                         font: .preferredFont(forTextStyle: .body))
 
-let config = ChartConfig(bar: barConfig,
-                         axesLabels: axesLabelConfig)
+let config = ChartConfig(axesLabels: axesLabelConfig)
                          
 chart.config.dashedLines.color = .darkGray
 ```
