@@ -2,7 +2,7 @@
 
 ## Chart
 ```swift
-let monthsData = [BarData(name: "jan", values: [33]), [...]]
+let monthsData = [MultiPlotable(name: "jan", values: [33, 43]), [...]]
 
 let data = ChartData(title: "Consumptions",
                      data: monthsData,
