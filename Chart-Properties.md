@@ -2,6 +2,7 @@
 
 | Property         | Functionality    |
 | :--------------- | :--------------- |
+| **`shouldScroll: Bool`** | Whether the chart should scroll. The chart will start scrolling once there is bar outside of the right bound. |
 | **`showAverageLine: Bool`** | Whether to show the average line. |
 | **`config: FLChartConfig`** | The configuration of the chart. |
 | **`highlightingDelegate: ChartHighlightingDelegate`** | The highlight view delegate that observes different states of the view. |
