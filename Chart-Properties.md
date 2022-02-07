@@ -4,11 +4,11 @@
 | :--------------- | :--------------- |
 | **`shouldScroll: Bool`** | Whether the chart should scroll. The chart will start scrolling once there is bar outside of the right bound. |
 | **`showAverageLine: Bool`** | Whether to show the average line. |
+| **`showTicks: Bool`** | Whether to show the axes ticks. |
 | **`config: FLChartConfig`** | The configuration of the chart. |
 | **`highlightingDelegate: ChartHighlightingDelegate`** | The highlight view delegate that observes different states of the view. |
 | **`updateChart(data:)`** | Updates the values of the chart with new data. |
 | **`cartesianPlane.yAxisPosition: YPosition`** | The position of the y axis. |
-| **`cartesianPlane.showTicks: Bool`** | Whether to show the axes ticks. |
 | **`cartesianPlane.showDashedLines: Bool`** | Whether to show the dash lines. |
 | **`cartesianPlane.showAverageLine: Bool`** | Whether to show the average line. |
 | **`cartesianPlane. showUnitsOfMeasure: Bool`** | Whether to show the axes unit of measure. |
