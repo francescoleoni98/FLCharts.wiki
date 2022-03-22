@@ -65,6 +65,23 @@ public final class CustomHighlightedView: UIView, HighlightedView {
 }
 ```
 
+## Line Chart X and Y Segments
+
+```swift
+let lineChartData = FLChartData([...],
+                                legendKeys: [
+                                   Key(key: "F1", yThresholds: [40 : .red,
+                                                                56 : .blue,
+                                                                84 : .green,
+                                                                100 : .orange],
+                                       data: monthsData),
+                                   Key(key: "F2", xColors: [.red,
+                                                            .blue,
+                                                            .green,
+                                                            .orange])],
+                                 [...])
+```
+
 ## Configurations
 
 ```swift
