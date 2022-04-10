@@ -91,8 +91,6 @@ let barConfig = FLBarConfig(colors: [.red, .blue, .green],
                             
 let axesLabelConfig = FLAxisLabelConfig(color: .black,
                                         font: .preferredFont(forTextStyle: .body))
-
-let config = ChartConfig(axesLabels: axesLabelConfig)
                          
-chart.config.dashedLines.color = .darkGray
+chart.config = ChartConfig(axesLabels: axesLabelConfig)
 ```
